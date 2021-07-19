@@ -1,5 +1,3 @@
-Welcome to the poiscaille-helpdesk-server wiki!
-
 # Welcome to the poiscaille-helpdesk-server wiki!
 
 ## Context
